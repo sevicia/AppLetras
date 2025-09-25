@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Letras</string>
+    <string name="titulo_app">Buscar letras</string>
+    <string name="buscar_art">Ingrese nombre artista</string>
+    <string name="buscar_title">Ingrese nombre canción</string>
+    <string name="btn_buscar">Buscar</string>
+    <string name="title_activity_letras">Ver letra</string>
+    <string name="tv_titulo"> </string>
+    <string name="tv_artista"> </string>
+    <string name="tv_letras"> </string>
+    <string name="btn_main">Atrás</string>
+    <string name="action_settings">Settings</string>
+    <string name="large_text">SUCK ME !!!!!!!!!!!!!</string>
+</resources>
