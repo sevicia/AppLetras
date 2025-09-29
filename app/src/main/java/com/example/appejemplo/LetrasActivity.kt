@@ -68,8 +68,8 @@ class LetrasActivity : AppCompatActivity() {
                     tvLetras.text = letra
                 }
             } catch (e: IOException) {
-                tvTitulo.text = "ERROR: INTERRUPCIÓN"
-                tvArtista.text = "La conexión fue interrumpida."
+                tvTitulo.text = "ERROR: BÚSQUEDA"
+                tvArtista.text = "La búsqueda fue interrumpida o no encontró resultados."
                 e.printStackTrace()
             } catch (e: JSONException) {
                 tvTitulo.text = "ERROR: DATOS"
